@@ -43,11 +43,11 @@ export type Project = {
 };
 
 /**
- * Portfolio projects — client-facing polish order (strongest first).
+ * Portfolio projects — beautiful brand/storefront sites first, then platforms & tools.
  * Featured = main grid. Non-featured with image = "More work".
  */
 export const projects: Project[] = [
-  {
+{
     title: "Fino",
     subtitle: "Tailor-made menswear",
     description:
@@ -64,24 +64,7 @@ export const projects: Project[] = [
     image: "/projects/fino.png",
     featured: true,
   },
-  {
-    title: "OneSign",
-    subtitle: "Digital signage platform",
-    description:
-      "Inventive Lab’s flagship product — turn any TV into a remotely managed display. Live product with web admin, Android TV players, and a Flutter client; also deployed for multi-site restaurant signage.",
-    highlights: [
-      "Built a full-stack signage platform: Next.js console, Kotlin Android TV player, Flutter client, and Supabase backend with realtime playlist sync.",
-      "Device pairing with anonymous TV auth, pairing codes, RLS-scoped ownership, and fleet monitoring.",
-      "Live product powering remote, real-time control of displays — including multi-site restaurant deployments.",
-    ],
-    stack: ["Next.js", "Supabase", "Kotlin", "Android TV", "Flutter", "TypeScript"],
-    live: "https://onesigntv.com",
-    repo: "https://github.com/Inventive-Lab-Inc/onesign",
-    year: "2025–2026",
-    image: "/projects/onesign.jpg",
-    featured: true,
-  },
-  {
+{
     title: "Viable",
     subtitle: "Footwear storefront + admin",
     description:
@@ -98,7 +81,7 @@ export const projects: Project[] = [
     image: "/projects/viable.png",
     featured: true,
   },
-  {
+{
     title: "GoVibe",
     subtitle: "Bags storefront + admin",
     description:
@@ -115,89 +98,7 @@ export const projects: Project[] = [
     image: "/projects/govibe.png",
     featured: true,
   },
-  {
-    title: "Ukilai",
-    subtitle: "Law firm ERP",
-    description:
-      "Cases, billing, staff, and day-to-day operations for legal teams — a production ERP spanning a Next.js UI and a Go GraphQL API.",
-    highlights: [
-      "Owned full-stack delivery: case workflows, billing surfaces, and shared design tokens across the monorepo.",
-      "Split concerns with a Go + GraphQL API so legal ops data stays consistent for staff and partners.",
-      "Shipped a deployable Vercel frontend used as the live product surface for firm operations.",
-    ],
-    stack: ["Next.js", "Go", "GraphQL", "TypeScript"],
-    live: "https://ukilai.vercel.app",
-    repo: "https://github.com/mr-aminul/law-erp",
-    year: "2025–2026",
-    image: "/projects/ukilai.png",
-    featured: true,
-  },
-  {
-    title: "Caliper",
-    subtitle: "AI CV screening",
-    description:
-      "Recruiter-facing CV screening product: upload or pull CVs, score candidates against job criteria, and surface related LinkedIn profiles — React frontend with a Fastify API on AWS.",
-    highlights: [
-      "Designed a production architecture: React + Vite client, Fastify API, Google OAuth, AWS RDS Postgres, and S3 for CV storage.",
-      "Built AI scoring against job criteria with optional Recruitee / profile-discovery integrations.",
-      "Workspace provisioning, JWT auth via Google JWKS, and encrypted workspace API keys at the boundary.",
-    ],
-    stack: ["React", "TypeScript", "Fastify", "AWS", "PostgreSQL", "S3"],
-    repo: "https://github.com/aminulnv/Caliper-CV-Screening",
-    year: "2026",
-    image: "/projects/caliper-login.png",
-    featured: true,
-  },
-  {
-    title: "CDBL Investor Portal",
-    subtitle: "Capital markets platform",
-    description:
-      "Lead developer for Tech4Time on a multi-module platform for Central Depository Bangladesh Limited (CDBL) — investor, data, document, nominee, and client management plus a companion Android app.",
-    highlights: [
-      "Owned end-to-end delivery across Investor Portal, Data Portal, Document Management, Nominee Management, and Client Management.",
-      "Full stack from system architecture and Figma UX through React/Next.js, Node.js on AWS, and PostgreSQL.",
-      "Shipped a companion Android app (Java/Kotlin) integrated with the web platform.",
-    ],
-    stack: ["TypeScript", "React", "Next.js", "Node.js", "AWS", "PostgreSQL", "Kotlin"],
-    year: "2026",
-    image: "/projects/cdbl-investor-portal.png",
-    featured: true,
-  },
-  {
-    title: "Investor Connect",
-    subtitle: "Investment matchmaking",
-    description:
-      "Bangladesh investment matchmaking — Flutter app as the product of record, with a Next.js desktop companion for landing, opportunities, deal room, escrow fund, and portfolio flows.",
-    highlights: [
-      "Built dual-platform demo: Flutter swipe deck → matches → deal room → escrow fund → portfolio, plus a seeker create wizard.",
-      "Shipped Next.js web companion with the same investor/seeker flows and localStorage demo state.",
-      "Wired end-to-end frontend object model across deck, matches, fund, and portfolio without a backend yet.",
-    ],
-    stack: ["Next.js", "Flutter", "TypeScript", "Tailwind CSS"],
-    live: "https://invest.inventivelab.bd",
-    repo: "https://github.com/mr-aminul/investor-connect",
-    year: "2026",
-    image: "/projects/investor-connect.jpg",
-    featured: true,
-  },
-  {
-    title: "Diagnostic Center",
-    subtitle: "Healthcare portal",
-    description:
-      "Multi-tenant diagnostic template with a bilingual public site (Bangla / English), patient OTP portal, and staff admin for bookings and reports.",
-    highlights: [
-      "Designed multi-tenant structure so clinics can run branded public + staff experiences from one codebase.",
-      "Built patient OTP access and staff admin for bookings, reports, and operational handoff.",
-      "Shipped Bangla/English UX so front-desk and patient flows work for local teams.",
-    ],
-    stack: ["Next.js", "Prisma", "PostgreSQL", "TypeScript"],
-    live: "https://diagnostic-center-website-omega.vercel.app",
-    repo: "https://github.com/mr-aminul/diagnostic-center-website",
-    year: "2025–2026",
-    image: "/projects/diagnostic-center.jpg",
-    featured: true,
-  },
-  {
+{
     title: "Pet Delight BD",
     subtitle: "Pet food ecommerce",
     description:
@@ -214,7 +115,170 @@ export const projects: Project[] = [
     image: "/projects/pets-delight.png",
     featured: true,
   },
-  {
+{
+    title: "Inventive Lab",
+    subtitle: "Company website",
+    description:
+      "Marketing site for Inventive Lab Inc — product studio behind OneSign and client systems across legal, healthcare, and capital markets.",
+    highlights: [
+      "Shipped a responsive Next.js marketing site for the studio brand and product narrative.",
+      "Positioned OneSign and delivery capabilities for prospects and partners.",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    live: "https://inventivelab.bd",
+    repo: "https://github.com/mr-aminul/inventivelab-website",
+    year: "2026",
+    image: "/projects/inventivelab.png",
+    featured: true,
+  },
+{
+    title: "Diagnostic Center",
+    subtitle: "Healthcare portal",
+    description:
+      "Multi-tenant diagnostic template with a bilingual public site (Bangla / English), patient OTP portal, and staff admin for bookings and reports.",
+    highlights: [
+      "Designed multi-tenant structure so clinics can run branded public + staff experiences from one codebase.",
+      "Built patient OTP access and staff admin for bookings, reports, and operational handoff.",
+      "Shipped Bangla/English UX so front-desk and patient flows work for local teams.",
+    ],
+    stack: ["Next.js", "Prisma", "PostgreSQL", "TypeScript"],
+    live: "https://diagnostic-center-website-omega.vercel.app",
+    repo: "https://github.com/mr-aminul/diagnostic-center-website",
+    year: "2025–2026",
+    image: "/projects/diagnostic-center.jpg",
+    featured: true,
+  },
+{
+    title: "Shah Jalal Fabricators",
+    subtitle: "Business website",
+    description:
+      "Marketing site for Shah Jalal Fabricators — company presence and services on a Vite/JS frontend deployed to Vercel.",
+    highlights: [
+      "Shipped a client-facing business website with Vercel deploy config.",
+      "Structured web build for a production fabricators brand.",
+    ],
+    stack: ["JavaScript", "Vite", "Vercel"],
+    live: "https://shahjalal-fabricators.vercel.app",
+    repo: "https://github.com/mr-aminul/shahjalal-fabricators",
+    year: "2026",
+    image: "/projects/shahjalal-fabricators.png",
+    featured: true,
+  },
+{
+    title: "ChiliRig",
+    subtitle: "Order & ops platform",
+    description:
+      "Order management product with cancellation flows, address validation, and Discord notifications for ops handoff.",
+    highlights: [
+      "Built order lifecycle surfaces with cancellation and address validation.",
+      "Integrated Discord alerts so ops teams catch order events in realtime.",
+    ],
+    stack: ["Next.js", "TypeScript", "Vercel"],
+    live: "https://chilirig.vercel.app",
+    repo: "https://github.com/mr-aminul/chilirig",
+    year: "2026",
+    image: "/projects/chilirig-hero.png",
+    featured: true,
+  },
+{
+    title: "CustomEcom",
+    subtitle: "Ecommerce admin + storefront",
+    description:
+      "Open-source ecommerce admin and shop — products, orders, customers, and store settings on Next.js with shadcn/ui, plus a customer-facing storefront.",
+    highlights: [
+      "Built product, order, and customer management surfaces with a clean shadcn/ui shell.",
+      "Shipped cart/checkout storefront alongside the admin dashboard.",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    live: "https://ecommerce-sand-gamma-74.vercel.app",
+    repo: "https://github.com/mr-aminul/ecommerce",
+    year: "2026",
+    image: "/projects/customecom.png",
+    featured: true,
+  },
+{
+    title: "Investor Connect",
+    subtitle: "Investment matchmaking",
+    description:
+      "Bangladesh investment matchmaking — Flutter app as the product of record, with a Next.js desktop companion for landing, opportunities, deal room, escrow fund, and portfolio flows.",
+    highlights: [
+      "Built dual-platform demo: Flutter swipe deck → matches → deal room → escrow fund → portfolio, plus a seeker create wizard.",
+      "Shipped Next.js web companion with the same investor/seeker flows and localStorage demo state.",
+      "Wired end-to-end frontend object model across deck, matches, fund, and portfolio without a backend yet.",
+    ],
+    stack: ["Next.js", "Flutter", "TypeScript", "Tailwind CSS"],
+    live: "https://invest.inventivelab.bd",
+    repo: "https://github.com/mr-aminul/investor-connect",
+    year: "2026",
+    image: "/projects/investor-connect.jpg",
+    featured: true,
+  },
+{
+    title: "OneSign",
+    subtitle: "Digital signage platform",
+    description:
+      "Inventive Lab’s flagship product — turn any TV into a remotely managed display. Live product with web admin, Android TV players, and a Flutter client; also deployed for multi-site restaurant signage.",
+    highlights: [
+      "Built a full-stack signage platform: Next.js console, Kotlin Android TV player, Flutter client, and Supabase backend with realtime playlist sync.",
+      "Device pairing with anonymous TV auth, pairing codes, RLS-scoped ownership, and fleet monitoring.",
+      "Live product powering remote, real-time control of displays — including multi-site restaurant deployments.",
+    ],
+    stack: ["Next.js", "Supabase", "Kotlin", "Android TV", "Flutter", "TypeScript"],
+    live: "https://onesigntv.com",
+    repo: "https://github.com/Inventive-Lab-Inc/onesign",
+    year: "2025–2026",
+    image: "/projects/onesign.jpg",
+    featured: true,
+  },
+{
+    title: "Ukilai",
+    subtitle: "Law firm ERP",
+    description:
+      "Cases, billing, staff, and day-to-day operations for legal teams — a production ERP spanning a Next.js UI and a Go GraphQL API.",
+    highlights: [
+      "Owned full-stack delivery: case workflows, billing surfaces, and shared design tokens across the monorepo.",
+      "Split concerns with a Go + GraphQL API so legal ops data stays consistent for staff and partners.",
+      "Shipped a deployable Vercel frontend used as the live product surface for firm operations.",
+    ],
+    stack: ["Next.js", "Go", "GraphQL", "TypeScript"],
+    live: "https://ukilai.vercel.app",
+    repo: "https://github.com/mr-aminul/law-erp",
+    year: "2025–2026",
+    image: "/projects/ukilai.png",
+    featured: true,
+  },
+{
+    title: "Caliper",
+    subtitle: "AI CV screening",
+    description:
+      "Recruiter-facing CV screening product: upload or pull CVs, score candidates against job criteria, and surface related LinkedIn profiles — React frontend with a Fastify API on AWS.",
+    highlights: [
+      "Designed a production architecture: React + Vite client, Fastify API, Google OAuth, AWS RDS Postgres, and S3 for CV storage.",
+      "Built AI scoring against job criteria with optional Recruitee / profile-discovery integrations.",
+      "Workspace provisioning, JWT auth via Google JWKS, and encrypted workspace API keys at the boundary.",
+    ],
+    stack: ["React", "TypeScript", "Fastify", "AWS", "PostgreSQL", "S3"],
+    repo: "https://github.com/aminulnv/Caliper-CV-Screening",
+    year: "2026",
+    image: "/projects/caliper-login.png",
+    featured: true,
+  },
+{
+    title: "CDBL Investor Portal",
+    subtitle: "Capital markets platform",
+    description:
+      "Lead developer for Tech4Time on a multi-module platform for Central Depository Bangladesh Limited (CDBL) — investor, data, document, nominee, and client management plus a companion Android app.",
+    highlights: [
+      "Owned end-to-end delivery across Investor Portal, Data Portal, Document Management, Nominee Management, and Client Management.",
+      "Full stack from system architecture and Figma UX through React/Next.js, Node.js on AWS, and PostgreSQL.",
+      "Shipped a companion Android app (Java/Kotlin) integrated with the web platform.",
+    ],
+    stack: ["TypeScript", "React", "Next.js", "Node.js", "AWS", "PostgreSQL", "Kotlin"],
+    year: "2026",
+    image: "/projects/cdbl-investor-portal.png",
+    featured: true,
+  },
+{
     title: "Krunch POS",
     subtitle: "Point of sale · contribution",
     description:
@@ -231,55 +295,7 @@ export const projects: Project[] = [
     image: "/projects/krunch-pos.png",
     featured: true,
   },
-  {
-    title: "Inventive Lab",
-    subtitle: "Company website",
-    description:
-      "Marketing site for Inventive Lab Inc — product studio behind OneSign and client systems across legal, healthcare, and capital markets.",
-    highlights: [
-      "Shipped a responsive Next.js marketing site for the studio brand and product narrative.",
-      "Positioned OneSign and delivery capabilities for prospects and partners.",
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-    live: "https://inventivelab.bd",
-    repo: "https://github.com/mr-aminul/inventivelab-website",
-    year: "2026",
-    image: "/projects/inventivelab.png",
-    featured: true,
-  },
-  {
-    title: "ChiliRig",
-    subtitle: "Order & ops platform",
-    description:
-      "Order management product with cancellation flows, address validation, and Discord notifications for ops handoff.",
-    highlights: [
-      "Built order lifecycle surfaces with cancellation and address validation.",
-      "Integrated Discord alerts so ops teams catch order events in realtime.",
-    ],
-    stack: ["Next.js", "TypeScript", "Vercel"],
-    live: "https://chilirig.vercel.app",
-    repo: "https://github.com/mr-aminul/chilirig",
-    year: "2026",
-    image: "/projects/chilirig-hero.png",
-    featured: true,
-  },
-  {
-    title: "CustomEcom",
-    subtitle: "Ecommerce admin + storefront",
-    description:
-      "Open-source ecommerce admin and shop — products, orders, customers, and store settings on Next.js with shadcn/ui, plus a customer-facing storefront.",
-    highlights: [
-      "Built product, order, and customer management surfaces with a clean shadcn/ui shell.",
-      "Shipped cart/checkout storefront alongside the admin dashboard.",
-    ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
-    live: "https://ecommerce-sand-gamma-74.vercel.app",
-    repo: "https://github.com/mr-aminul/ecommerce",
-    year: "2026",
-    image: "/projects/customecom.png",
-    featured: true,
-  },
-  {
+{
     title: "Invoice Management",
     subtitle: "Invoicing & estimates",
     description:
@@ -295,7 +311,7 @@ export const projects: Project[] = [
     image: "/projects/invoice-management.png",
     featured: true,
   },
-  {
+{
     title: "Bus Management System",
     subtitle: "Fleet & operations",
     description:
@@ -311,7 +327,7 @@ export const projects: Project[] = [
     image: "/projects/bus-mgt-login.png",
     featured: true,
   },
-  {
+{
     title: "MoneyLogger",
     subtitle: "Expense tracker",
     description:
@@ -327,7 +343,7 @@ export const projects: Project[] = [
     image: "/projects/moneylogger.png",
     featured: true,
   },
-  {
+{
     title: "Auth Basement",
     subtitle: "Auth starter kit",
     description:
@@ -343,7 +359,7 @@ export const projects: Project[] = [
     image: "/projects/auth-basement.png",
     featured: true,
   },
-  {
+{
     title: "SaaS Basement",
     subtitle: "SaaS app shell",
     description:
@@ -359,23 +375,7 @@ export const projects: Project[] = [
     image: "/projects/saas-basement.png",
     featured: true,
   },
-  {
-    title: "Shah Jalal Fabricators",
-    subtitle: "Business website",
-    description:
-      "Marketing site for Shah Jalal Fabricators — company presence and services on a Vite/JS frontend deployed to Vercel.",
-    highlights: [
-      "Shipped a client-facing business website with Vercel deploy config.",
-      "Structured web build for a production fabricators brand.",
-    ],
-    stack: ["JavaScript", "Vite", "Vercel"],
-    live: "https://shahjalal-fabricators.vercel.app",
-    repo: "https://github.com/mr-aminul/shahjalal-fabricators",
-    year: "2026",
-    image: "/projects/shahjalal-fabricators.png",
-    featured: true,
-  },
-  {
+{
     title: "QuizMaster",
     subtitle: "Interactive quiz platform",
     description:
