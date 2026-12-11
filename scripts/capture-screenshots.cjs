@@ -26,6 +26,12 @@ const targets = [
     ext: "png",
   },
   {
+    slug: "fino",
+    url: "https://fino.inventivelab.bd",
+    ext: "png",
+    waitForImg: 'img[src*="hero"]',
+  },
+  {
     slug: "pets-delight",
     url: "https://petdelight.inventivelab.bd",
     ext: "png",

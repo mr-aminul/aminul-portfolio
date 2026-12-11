@@ -99,6 +99,23 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    title: "Fino",
+    subtitle: "Tailor-made menswear",
+    description:
+      "Uttara menswear brand — Next.js storefront for shirts, panjabi, and trousers with lookbook, cart, WhatsApp-first ordering, and a studio orders view for the atelier.",
+    highlights: [
+      "Shipped a mobile-first brand site with collection, product pages, lookbook, and map-backed studio contact.",
+      "Built cart + checkout that routes orders to WhatsApp and a local studio orders console.",
+      "Deployed live on Inventive Lab VPS (Caddy) at fino.inventivelab.bd.",
+    ],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "MapLibre"],
+    live: "https://fino.inventivelab.bd",
+    repo: "https://github.com/mr-aminul/fino-website",
+    year: "2026",
+    image: "/projects/fino.png",
+    featured: true,
+  },
+  {
     title: "Ukilai",
     subtitle: "Law firm ERP",
     description:
